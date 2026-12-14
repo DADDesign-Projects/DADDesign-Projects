@@ -27,7 +27,7 @@ Welcome to my GitHub profile! I'm passionate about embedded audio solutions deve
   - Complete P01A01 Software: A fully integrated software stack that brings all hardware and framework elements together into a functional guitar effects pedal.
         
 #### **🐼PENDA Platform powered by Electrosmith Daisy Seed**
-- **[PENDA-Hardware](https://github.com/DADDesign-Projects/PENDA-Hardware)** ⭐ 12 stars
+- **[PENDA-Hardware](https://github.com/DADDesign-Projects/PENDA-Hardware)** ⭐ 13 stars
   - PCB and electronic design
   - Professional KiCad design
   - Optimized for audio effects pedals
@@ -59,7 +59,7 @@ Welcome to my GitHub profile! I'm passionate about embedded audio solutions deve
 
 ### 🎵 **Advanced Audio Projects**
 
-- **[Asynchronous-SPDIF-Mixer](https://github.com/DADDesign-Projects/Asynchronous-SPDIF-Mixer)** ⭐ 12 stars
+- **[Asynchronous-SPDIF-Mixer](https://github.com/DADDesign-Projects/Asynchronous-SPDIF-Mixer)** ⭐ 13 stars
   - Asynchronous S/PDIF mixer on STM32H743
   - Synchronization and mixing of 3 S/PDIF streams
   - Automatic clock drift compensation
